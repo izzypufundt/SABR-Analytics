@@ -1,1 +1,3 @@
 # SABR-Analytics
+
+This repository contains work completed as part of the SABR Analytics Certification through the Society for American Baseball Research, in which I am pursuing to deepen my understanding of sabermetrics and data-driven baseball analytics. Course One, which I completed, focused on advanced baseball statistics and their real-world applications, and ended with a comparison and analysis of position players and pitchers. As I progress through the remaining courses, this repository will continue to grow with new projects, research, and analytical work spanning hitting, pitching, and broader baseball operations topics.
